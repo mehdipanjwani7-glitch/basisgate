@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mehdipanjwani7-glitch.github.io/basisgate/sitemap.xml

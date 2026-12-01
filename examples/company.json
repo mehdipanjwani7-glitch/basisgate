@@ -1,0 +1,14 @@
+{
+  "sources": [
+    {"id":"delivery-note","content":"Approved delivery note: standard delivery takes two working days.","readers":["alice"],"cost":2},
+    {"id":"returns-note","content":"Approved returns note: unused products can be returned within thirty days.","readers":["alice"],"cost":2},
+    {"id":"published-handbook","content":"Published customer handbook. Standard delivery: two working days. Returns: thirty days for unused products.","readers":["*"],"cost":3},
+    {"id":"signed-contract","content":"Synthetic restricted contract: Example Ltd receives a 12 percent discount.","readers":["alice"],"cost":8},
+    {"id":"active-order","content":"Synthetic restricted order: Example Ltd has an active annual order.","readers":["alice"],"cost":5}
+  ],
+  "claims": [
+    {"id":"delivery","content":"Standard delivery takes two working days.","support":{"any":[{"source":"delivery-note"},{"source":"published-handbook"}]}},
+    {"id":"returns","content":"Unused products can be returned within thirty days.","support":{"any":[{"source":"returns-note"},{"source":"published-handbook"}]}},
+    {"id":"discount-applicable","content":"The 12 percent contractual discount applies to the active Example Ltd order.","support":{"all":[{"source":"signed-contract"},{"source":"active-order"}]}}
+  ]
+}

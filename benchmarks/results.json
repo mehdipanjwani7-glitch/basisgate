@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "workload": "synthetic; fixed construction, no model calls, no customer data",
+  "engine_sha256": "0d782306ebe6c688eb9a41b01fb15d172373f5725df5d12b2cff3c09d614591d",
+  "environment": {
+    "python": "3.14.8",
+    "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+    "machine": "arm64"
+  },
+  "factorized": {
+    "pairs": 80,
+    "minimal_support_sets": "1208925819614629174706176",
+    "source_variables": 160,
+    "reachable_bdd_nodes": 160,
+    "allocated_bdd_nodes": 6560,
+    "apply_operations": 15963,
+    "compile_ms": 20.416207960806787,
+    "initial_optimize_ms": 0.1581659889779985,
+    "source_revoke_update_ms": 0.06620801286771894,
+    "nodes_revisited": 1,
+    "witness_cost": 80,
+    "position_updates": [
+      {
+        "selected_source_position": 0,
+        "nodes_revisited": 1,
+        "milliseconds": 0.06079103332012892
+      },
+      {
+        "selected_source_position": 40,
+        "nodes_revisited": 81,
+        "milliseconds": 0.09895896073430777
+      },
+      {
+        "selected_source_position": 79,
+        "nodes_revisited": 159,
+        "milliseconds": 0.12924999464303255
+      }
+    ],
+    "enumerator": {
+      "status": "budget_exhausted",
+      "expanded": 10000,
+      "limit": 10000
+    },
+    "enumerator_ms": 5.00045798253268
+  },
+  "shared_basis": {
+    "claims": 80,
+    "independent_cost": 160,
+    "joint_cost": 120,
+    "cost_reduction_percent": 25.0,
+    "joint_compile_and_optimize_ms": 18.28558399574831,
+    "independent_compile_and_optimize_ms": 2.1116670104674995
+  },
+  "sqlite": {
+    "claims": 100000,
+    "source_versions_including_lineage_guards": 100002,
+    "import_seconds": 17.44519862497691,
+    "requested_claims": 64,
+    "cold_prepare_ms": 10.89537498774007,
+    "warm_prepare_p50_ms": 1.073688006727025,
+    "warm_prepare_p95_ms": 1.2189580011181533,
+    "after_revoke_prepare_ms": 10.109082970302552,
+    "revoked_old_ticket": "blocked",
+    "fresh_alternative": "public",
+    "policy_nodes_revisited_after_revoke": 66,
+    "sqlite_bytes": 285123280
+  },
+  "limitations": [
+    "No throughput/availability claim for production deployments.",
+    "Exact optimization is conditional on successful bounded compilation; bad variable order can be exponential.",
+    "The enumerator is a simple bounded baseline, not ProvSQL, ZMem or an implementation of the cited revocation paper.",
+    "Incremental node counts exclude reading and comparing the source availability snapshot.",
+    "Disclosure costs are configured fixture weights, not measured monetary or privacy risk."
+  ]
+}

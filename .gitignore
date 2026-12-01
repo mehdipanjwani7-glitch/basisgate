@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.venv/
+*.egg-info/
+build/
+dist/
+*.db
+*.db-wal
+*.db-shm
+*.log
+.local/
+.DS_Store
+.ruff_cache/
+packet.json
+basisgate.db*

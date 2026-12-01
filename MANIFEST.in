@@ -1,0 +1,10 @@
+include LICENSE README.md SECURITY.md CONTRIBUTING.md AGENTS.md
+recursive-include basisgate *.py
+recursive-include tests *.py
+recursive-include examples *.py *.json
+recursive-include benchmarks *.py *.json
+recursive-include research *.md
+recursive-include scripts *.py
+recursive-include web *.html *.css *.js *.svg
+recursive-include docs *.html *.css *.js *.svg *.json *.txt *.xml .nojekyll
+prune .local

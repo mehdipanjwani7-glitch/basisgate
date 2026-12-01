@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "basisgate"
+version = "0.1.0"
+description = "Compile shared evidence into minimum-cost authorized AI context, with revocation-aware release tickets."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{name = "Muhammad Mehdi"}]
+dependencies = []
+
+[project.scripts]
+basisgate = "basisgate.cli:main"
+
+[project.urls]
+Repository = "https://github.com/mehdipanjwani7-glitch/basisgate"
+Documentation = "https://github.com/mehdipanjwani7-glitch/basisgate#readme"
+
+[tool.setuptools.packages.find]
+include = ["basisgate*"]
